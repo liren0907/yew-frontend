@@ -1,0 +1,38 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Trunk / WebAssembly
+dist/
+
+# Node.js / NPM
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Generated CSS (Tailwind)
+# Assuming style.css is generated from tailwind.css
+style.css
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local

@@ -1,0 +1,17 @@
+[tools]
+# Pin Tailwind CLI that Trunk downloads & runs when needed (optional to keep consistent env)
+tailwindcss = "3.3.5"
+
+[watch]
+# Watch Tailwind config files so a change triggers rebuild
+watch = [
+  "tailwind.config.js",
+  "postcss.config.js",
+  "tailwind.css"
+]
+
+[[hooks]]
+stage = "pre_build"
+command = "npm"
+command_arguments = ["run", "build:css"]
+
